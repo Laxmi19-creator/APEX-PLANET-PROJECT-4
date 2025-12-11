@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Full Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-brand">My Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link active">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about" class="section active">
+            <h2>About Me</h2>
+            <p>Hi, I'm Laxmi Gupta a web developer passionate about creating interactive, responsive websites. This portfolio showcases my skills in HTML, CSS, and JavaScript, including advanced features like local storage and dynamic data handling.</p>
+            
+        </section>
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+            <div class="project-tabs">
+                <button class="tab-btn active" data-tab="todo">To-Do List App</button>
+                <button class="tab-btn" data-tab="products">Product Listing</button>
+            </div>
+            <div id="todo-tab" class="tab-content active">
+                <h3>To-Do List with Local Storage</h3>
+                <input type="text" id="taskInput" placeholder="Add a new task...">
+                <button id="addTaskBtn">Add Task</button>
+                <ul id="taskList"></ul>
+            </div>
+            <div id="products-tab" class="tab-content">
+                <h3>Product Listing with Filtering & Sorting</h3>
+                <div class="filters">
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Books">Books</option>
+                        <option value="Clothing">Clothing</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="">All Prices</option>
+                        <option value="0-50">$0 - $50</option>
+                        <option value="51-100">$51 - $100</option>
+                        <option value="101+">$101+</option>
+                    </select>
+                    <select id="sortOption">
+                        <option value="rating-desc">Sort by Rating (High to Low)</option>
+                        <option value="rating-asc">Sort by Rating (Low to High)</option>
+                        <option value="price-asc">Sort by Price (Low to High)</option>
+                        <option value="price-desc">Sort by Price (High to Low)</option>
+                    </select>
+                </div>
+                <div id="productList" class="product-grid"></div>
+            </div>
+        </section>
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 My Portfolio. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+    <script src="Script.js"></script>
+</body>
+</html>
